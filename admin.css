@@ -1,0 +1,431 @@
+/* Admin panel: same palette and typography as the public site, laid out for desktop work. */
+.admin-shell {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  min-height: 100vh;
+  background: #f4f6f3;
+}
+.admin-sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 26px 16px;
+  border-right: 1px solid var(--line);
+  background: #fff;
+}
+.admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 8px;
+}
+.admin-brand .brand-mark {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #273228;
+  color: #fff;
+  font: 800 17px "Manrope";
+}
+.admin-brand strong {
+  display: block;
+  font: 800 14px "Manrope";
+}
+.admin-brand small {
+  color: #8b918a;
+  font-size: 11px;
+}
+.admin-sidebar nav {
+  display: grid;
+  gap: 4px;
+}
+.admin-sidebar nav button,
+.back-to-site {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: #5d655d;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+}
+.admin-sidebar nav button:hover,
+.back-to-site:hover {
+  background: var(--surface);
+}
+.admin-sidebar nav button.active {
+  background: var(--sage);
+  color: #2f3d31;
+}
+.back-to-site {
+  margin-top: auto;
+  border: 1px solid #e2e5e1;
+}
+.admin-main {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 40px 48px 80px;
+}
+.admin-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.admin-header h1 {
+  margin: 0;
+  font: 800 30px/1.1 "Manrope";
+  letter-spacing: -0.04em;
+}
+.admin-card {
+  margin-bottom: 16px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: #fff;
+}
+.admin-card h2 {
+  margin: 0 0 16px;
+  font: 700 16px "Manrope";
+}
+.admin-card-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+.admin-empty {
+  margin: 0 0 12px;
+  padding: 22px 0;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.stat-card {
+  padding: 20px 22px;
+  border: 1px solid #d9e2d8;
+  border-radius: 22px;
+  background: var(--sage);
+}
+.stat-card span {
+  color: #5c6e5d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.stat-card strong {
+  display: block;
+  margin-top: 6px;
+  font: 800 40px/1 "Manrope";
+  letter-spacing: -0.04em;
+}
+.admin-latest button {
+  grid-template-columns: 51px 1fr 18px;
+}
+.data-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.data-card h2 {
+  margin-bottom: 6px;
+}
+.data-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.admin-search {
+  max-width: 440px;
+  margin: 0 0 16px;
+}
+.list-card {
+  padding-block: 8px;
+}
+.admin-row {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.admin-row:last-child {
+  border-bottom: 0;
+}
+.admin-row .thumb {
+  width: 56px;
+  height: 56px;
+}
+.admin-row-main strong {
+  display: block;
+  overflow: hidden;
+  font: 700 13px "Manrope";
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.admin-row-main small {
+  display: block;
+  margin-top: 4px;
+  color: #8b918a;
+  font-size: 11px;
+}
+.admin-row-actions {
+  display: flex;
+  gap: 8px;
+}
+.icon-button {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e2e5e1;
+  border-radius: 13px;
+  background: #fff;
+  color: #535b54;
+}
+.icon-button:hover {
+  background: var(--surface);
+}
+.icon-button.danger:hover {
+  border-color: #ecd5cd;
+  background: #f8eeea;
+  color: #8f4a3d;
+}
+
+/* Form */
+.admin-form {
+  display: block;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.field > span {
+  color: #5d655d;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+.field input,
+.field select,
+.field textarea,
+.ingredient-row input,
+.step-row textarea {
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  padding: 0 14px;
+  border: 1px solid #e2e5e1;
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  font: 400 14px "DM Sans", sans-serif;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.field textarea,
+.step-row textarea {
+  height: auto;
+  padding: 12px 14px;
+  line-height: 1.5;
+  resize: vertical;
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus,
+.ingredient-row input:focus,
+.step-row textarea:focus {
+  outline: 0;
+  border-color: #aebcae;
+  box-shadow: 0 0 0 3px rgba(137, 157, 139, 0.14);
+}
+.field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 14px;
+}
+.field-grid.four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.field-error {
+  margin: 4px 0 8px;
+  color: #8f4a3d;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+.field .field-error {
+  margin: 0;
+}
+.photo-field {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.photo-preview {
+  height: 140px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--surface);
+}
+.photo-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.photo-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.row-list {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.ingredient-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 100px 120px 40px;
+  gap: 8px;
+}
+.step-row {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) 40px;
+  gap: 10px;
+  align-items: start;
+}
+.step-index {
+  width: 28px;
+  height: 28px;
+  margin-top: 9px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--sage);
+  color: #596d5b;
+  font: 700 11px "Manrope";
+}
+.add-row {
+  height: 40px;
+  font-size: 12px;
+}
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 6px;
+}
+
+@media (max-width: 899px) {
+  .admin-shell {
+    grid-template-columns: 1fr;
+  }
+  .admin-sidebar {
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    overflow-x: auto;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    z-index: 20;
+  }
+  .admin-brand > span {
+    display: none;
+  }
+  .admin-sidebar nav {
+    display: flex;
+    gap: 4px;
+  }
+  .admin-sidebar nav button,
+  .back-to-site {
+    flex: none;
+    height: 40px;
+    padding: 0 12px;
+  }
+  .back-to-site {
+    margin: 0 0 0 auto;
+  }
+  .admin-main {
+    padding: 22px 16px 60px;
+  }
+  .admin-header {
+    flex-wrap: wrap;
+  }
+  .admin-header h1 {
+    font-size: 25px;
+  }
+  .admin-card {
+    padding: 18px 16px;
+    border-radius: 20px;
+  }
+  .data-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .field-grid.four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .field-grid {
+    grid-template-columns: 1fr;
+  }
+  .field-grid.four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .photo-field {
+    grid-template-columns: 1fr;
+  }
+  .photo-preview {
+    height: 180px;
+  }
+  .ingredient-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 40px;
+  }
+  .ingredient-row input:first-child {
+    grid-column: 1 / -1;
+  }
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+  .form-actions button {
+    width: 100%;
+  }
+  .stat-card strong {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 560px) {
+  .admin-sidebar nav button:not(.active) span,
+  .back-to-site span {
+    display: none;
+  }
+  .admin-sidebar nav button,
+  .back-to-site {
+    padding: 0 11px;
+  }
+}
